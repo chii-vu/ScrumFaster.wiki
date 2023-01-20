@@ -1,5 +1,3 @@
-# Deliverable 1
-
 Group name: Null Reference Exception
 
 Group members:
