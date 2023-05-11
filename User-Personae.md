@@ -4,17 +4,17 @@
 
 Katia Codebug is a third-year university student working on a group project for a Software Engineering course. As part of the curriculum, she is learning various techniques used to build robust, efficient, and useful software; one of which is the Scrum framework. Katia and her team wish to split up the work in an efficient manner, so everyone can contribute to the project and ensure they get things done on time. Though it is important to adhere to a schedule, they also want some flexibility in case they run into issues, fall behind, or simply change their mind.</span>
 
-Epic: As Katia Codebug, I want to be able to assign different tasks to different team members and have this information displayed in a cohesive and organized manner. It should be easy to see what tasks need to be done, who is doing which task, and when the tasks should be completed. If anything changes, we can reassign and update the tasks accordingly, i.e. in a way that retains the structure, yet does not diminish the fluidity of our workflow.
+**Epic:** As Katia Codebug, I want to be able to assign different tasks to different team members and have this information displayed in a cohesive and organized manner. It should be easy to see what tasks need to be done, who is doing which task, and when the tasks should be completed. If anything changes, we can reassign and update the tasks accordingly, i.e. in a way that retains the structure, yet does not diminish the fluidity of our workflow.
 
-User story 1: As Katia Codebug, I want to be able to assign different tasks to different team members, so that we can split up the work and everyone knows which part of the project they’re expected to contribute to. **2 points**
+**User story 1:** As Katia Codebug, I want to be able to assign different tasks to different team members, so that we can split up the work and everyone knows which part of the project they’re expected to contribute to. **2 points**
 
-User story 2: As Katia Codebug, I want to reassign tasks if need be, so that we can update our plans as we work and as things change. **1 point**
+**User story 2:** As Katia Codebug, I want to reassign tasks if need be, so that we can update our plans as we work and as things change. **1 point**
 
-Acceptance Tests:
+### Acceptance Tests:
 
-For user story 1) Users can write a name/multiple names (when creating the task) beside a task to indicate the person/people working on it.
+**For user story 1)** Users can write a name/multiple names (when creating the task) beside a task to indicate the person/people working on it.
 
-For user story 2) Users can change the name/s of the person/people assigned to a particular task.
+**For user story 2)** Users can change the name/s of the person/people assigned to a particular task.
 
 ## Persona 2: Professor Marcus Ramen
 
@@ -64,7 +64,8 @@ For user story 1) When a task is selected, a number scale will appear and the us
 
 For user story 2) After the user has ranked their tasks, ScrumFaster will then sort each task according to how they are ranked.
 
-## Persona 5: Timothee Lakemen is a developer with decades of experience. Tim brings a lot of valuable leadership experience and knowledge to the table. His experience allows him to excel at guiding teams through the development process. Tim has been hired by a new company who wishes for Tim to guide their various disorganized teams and implement the scrum framework in their development environment.
+## Persona 5: Timothee Lakemen is a developer with decades of experience.
+Tim brings a lot of valuable leadership experience and knowledge to the table. His experience allows him to excel at guiding teams through the development process. Tim has been hired by a new company who wishes for Tim to guide their various disorganized teams and implement the scrum framework in their development environment.
 
 Epic: As Timothee Lakemen, I want to use the scrum framework to keep my teams on track and complete tasks on time.
 
